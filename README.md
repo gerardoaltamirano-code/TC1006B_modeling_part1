@@ -1,4 +1,4 @@
-# CRISP-DM Phase 4: Visualizing Netflix Weekly Data. Part 1: Line plots
+# CRISP-DM Phase 4: Visualizing Netflix Weekly Data. Part 1: Line Charts
 
 In the previous phase, we cleaned and standardized the Netflix Weekly Data. We will now create visualizations to identify audience trends, popular titles, content longevity, and differences between categories.
 
@@ -122,7 +122,7 @@ fig_line_1.update_layout(title_x=0.5)
 
 ---
 
-## 4. Multiple lines chart: Weekly audience by category
+## 4. Multiple-line chart: Weekly audience by category
 
 We will calculate the total `weekly_views` for each `week` and `category` to compare how the audience of each Netflix category changes over time.
 
@@ -187,7 +187,7 @@ fig_line_2.show()
 
 ### Tuning the graph
 
-The `line` function accepts the following optional arguments:
+The `px.line()` function accepts the following optional arguments:
 
 `color="category"` creates a separate line and assigns a different color to each category.
 
@@ -197,7 +197,7 @@ The `line` function accepts the following optional arguments:
 
 ---
 
-## 5. Multiple lines chart: Monthly audience by year
+## 5. Multiple-line chart: Monthly audience by year
 
 We will calculate the total `weekly_views` for each month and year to compare Netflix's monthly audience across different years.
 
